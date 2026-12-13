@@ -6,11 +6,6 @@
 
 **Event-driven AWS cloud security operations agent for real-time auditing, investigation, and guarded remediation.**
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-CloudPilot_AI-2563eb?style=for-the-badge)](https://cloudpilot-ai.codeworker.workers.dev/)
-[![Frontend](https://img.shields.io/badge/React_18-TypeScript_%2B_Vite-0ea5e9?style=for-the-badge)](package.json)
-[![Backend](https://img.shields.io/badge/Deno-Supabase_Edge_%2F_SQLite-059669?style=for-the-badge)](local-server.ts)
-[![AWS SDK v3](https://img.shields.io/badge/AWS_SDK_v3-40%2B_Services-d97706?style=for-the-badge)](supabase/functions/aws-executor/index.ts)
-
 [Live Demo](https://cloudpilot-ai.codeworker.workers.dev/) • [Technical Documentation](TECHNICAL_DOCUMENTATION.md) • [Security Manual](SECURITY.md) • [Quick Start](#quick-start)
 
 </div>
