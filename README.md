@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="public/favicon.svg" alt="CloudPilot AI" width="76" height="76" />
+<img src="public/favicon.svg" alt="CloudPilot AI" width="112" height="112" />
 
 # CloudPilot AI
 
