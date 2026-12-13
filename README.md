@@ -120,11 +120,11 @@ You can also open **`/skills`** (**Skills Catalog & Persona Studio**) to inspect
   <em>Figure 3: Serverless EventBridge + Lambda sidecar running inside your AWS VPC boundary with real-time TLS telemetry sync.</em>
 </div>
 
-For teams requiring event evaluation **100% inside their own AWS VPC boundary**, CloudPilot provides a serverless sidecar (`deploy/lambda/handler.ts`) triggered by **Amazon EventBridge** on CloudTrail mutations (`AuthorizeSecurityGroupIngress`, `PutBucketPolicy`, `PutBucketAcl`, `AttachUserPolicy`):
+For teams that want security events evaluated **entirely inside their own AWS VPC**, CloudPilot provides a lightweight serverless sidecar (`deploy/lambda/handler.ts`). It uses **Amazon EventBridge** and **AWS Lambda** to catch risky CloudTrail changes — such as open SSH/RDP ports (`0.0.0.0/0` on `22`/`3389`), public S3 bucket exposures, and IAM policy updates — the moment they happen, with **$0 idle cost**. *(Auto-remediation IAM permissions are included in the templates, while the handler currently flags events in real time.)*
 
-- **1-Click CloudFormation:** [`deploy/cloudformation/cloudpilot-in-vpc.yaml`](deploy/cloudformation/cloudpilot-in-vpc.yaml) — deploys Lambda + EventBridge rule + IAM Execution Role in under 60 seconds with **$0 idle cost**. Flags open `0.0.0.0/0` rules on ports 22/3389 and public S3 policy/ACL changes in real time *(auto-remediation IAM permissions are provisioned/scaffolded, not yet active)*.
-- **Drop-In Terraform Module:** [`deploy/terraform/`](deploy/terraform/) — configurable inputs (`vpc_id`, `subnet_ids`, `cloudpilot_api_key`, `auto_remediation_enabled`) with DLQ and CloudWatch Logs retention.
-- **Interactive Configurator & Cleanup (`/in-vpc-agent`):** Live parameter updates for CloudFormation/Terraform snippets, local drift testing, and 1-click CLI teardown streaming.
+- **Deploy with CloudFormation:** Use [`deploy/cloudformation/cloudpilot-in-vpc.yaml`](deploy/cloudformation/cloudpilot-in-vpc.yaml) to spin up the Lambda function, EventBridge rule, and IAM role in under a minute.
+- **Deploy with Terraform:** Use the reusable module in [`deploy/terraform/`](deploy/terraform/) to configure your VPC, private subnets, and API key, with built-in CloudWatch Logs retention and a dead-letter queue (DLQ).
+- **Configure & Manage in the UI (`/in-vpc-agent`):** Customize CloudFormation or Terraform snippets for your VPC and region, run local test events, and decommission the stack cleanly with guided AWS CLI commands.
 
 | Capability | AWS GuardDuty | AWS Security Hub | CloudPilot In-VPC Agent |
 | :--- | :--- | :--- | :--- |
