@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="public/favicon.svg" alt="CloudPilot AI" width="76" height="76" />
+
 # CloudPilot AI
 
 **Event-driven AWS cloud security operations agent for real-time auditing, investigation, and guarded remediation.**
