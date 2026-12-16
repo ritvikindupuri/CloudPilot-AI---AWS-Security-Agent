@@ -6,7 +6,7 @@
 
 **Event-driven AWS cloud security operations agent for real-time auditing, investigation, and guarded remediation.**
 
-[Live Demo](https://cloudpilot-ai.codeworker.workers.dev/) • [Technical Documentation](TECHNICAL_DOCUMENTATION.md) • [Security Manual](SECURITY.md) • [Quick Start](#quick-start)
+[Live Demo](https://cloudpilot-ai.codeworker.workers.dev/) • [Technical Documentation](https://github.com/ritvikindupuri/CloudPilot-AI---AWS-Security-Agent/blob/main/docs/CloudPilot_AI_Technical_Documentation.pdf) • [Security Manual](SECURITY.md) • [Quick Start](#quick-start)
 
 </div>
 
@@ -66,7 +66,7 @@ CloudPilot AI uses the `@supabase/supabase-js` client across both cloud producti
 | **Cloud (Production)** | Supabase GoTrue Auth (JWTs, MFA, SSO/SAML) + Supabase Edge Functions (Deno; `verify_jwt = true` on user endpoints, `x-guardian-secret` on internal cron/event endpoints, `STRIPE_WEBHOOK_SECRET` on billing webhooks) | **Supabase PostgreSQL** with Row-Level Security (RLS) policies | Native **`pg_cron`** + **`pg_net`** invokes `guardian-scheduler` (`x-guardian-secret` constant-time auth) for automated cost, drift, and SNS checks |
 | **Local / Docker** | Local Deno gateway (`local-server.ts` on port `54321`) emulating Supabase Auth & PostgREST | Local **SQLite** database (`cloudpilot.db`) with PBKDF2 password hashing | Runs all edge function logic locally with zero external cloud DB setup |
 
-> For the complete service-by-service breakdown and sequence internals, see [TECHNICAL_DOCUMENTATION.md](TECHNICAL_DOCUMENTATION.md).
+> For the complete service-by-service breakdown and sequence internals, see [CloudPilot_AI_Technical_Documentation.pdf](https://github.com/ritvikindupuri/CloudPilot-AI---AWS-Security-Agent/blob/main/docs/CloudPilot_AI_Technical_Documentation.pdf).
 
 ---
 
