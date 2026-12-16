@@ -271,7 +271,7 @@ SUPABASE_URL=http://localhost:54321
 
 For security concerns or questions about this hardening:
 - Review `SECURITY.md` for threat model and detailed architecture
-- Check `TECHNICAL_DOCUMENTATION.md` for implementation details
+- Check [docs/CloudPilot_AI_Technical_Documentation.pdf](docs/CloudPilot_AI_Technical_Documentation.pdf) for implementation details
 - Open a security advisory via GitHub Security tab for vulnerability reports
 
 ---
