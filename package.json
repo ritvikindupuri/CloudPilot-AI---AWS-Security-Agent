@@ -116,7 +116,7 @@
     "sharp": "^0.35.5",
     "undici": "^7.30.1",
     "source-map-js": "^1.2.2",
-    "dompurify": "^3.4.17",
+    "dompurify": "^3.5.1",
     "brace-expansion": "2.1.7",
     "adm-zip": "0.6.1"
   }
