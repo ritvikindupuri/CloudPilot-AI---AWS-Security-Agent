@@ -83,7 +83,7 @@
     "zod": "^4.6.6"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.64.0",
+    "@cloudflare/vite-plugin": "^1.72.1",
     "@eslint/js": "^9.32.0",
     "@playwright/test": "^1.57.0",
     "@tailwindcss/typography": "^0.5.16",
@@ -108,7 +108,7 @@
     "typescript-eslint": "^8.71.2",
     "vite": "^6.4.5",
     "vitest": "^3.2.4",
-    "wrangler": "^4.151.1"
+    "wrangler": "^4.171.0"
   },
   "overrides": {
     "tinypool": "^2.2.0",
